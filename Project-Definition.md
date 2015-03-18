@@ -1,10 +1,10 @@
 # Why this project?
 
-* Because Colin is making me do this
+* To learn how to make a sweet weather app. To learn how to utilize jQuery, JavaScript, and semantic ui.
 
-# What's going to be different about *your* weather site/app?
+# What's going to be different about **your** app?
 
-* Llamas and dresses.
+* It'll look nice.
 
 # Research. Find other weather sites/apps/channels, etc. **not** listed.
 
